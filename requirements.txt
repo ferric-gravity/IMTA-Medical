@@ -1,0 +1,33 @@
+# Core Python utilities
+numpy
+requests
+pyyaml
+
+# Speech recognition
+faster-whisper
+ctranslate2
+soundfile
+
+# Microphone streaming
+sounddevice
+
+# Transformers / LLM inference
+transformers
+accelerate
+
+# Quantization experiments
+bitsandbytes
+torch
+
+# Benchmarking and experiments
+tqdm
+
+# Piper TTS audio playback
+piper-tts
+pathvalidate
+
+# Optional but useful
+scipy
+
+# Serving Dependancy
+vllm
